@@ -41,3 +41,30 @@ repository first and follow its local guide when one exists.
 Unless a repository states otherwise, contributions are licensed under the
 repository's license (Apache-2.0 for OTPKI-authored projects, upstream license
 terms preserved in forks).
+
+## Addendum: AI-Assisted Contributions
+
+We allow the responsible use of generative AI tools and coding agents (e.g., Claude, Cursor, GitHub Copilot, Codex) provided every contribution meets our quality, security, and licensing standards.
+
+### 1. Human Accountability & Understanding
+- **Human-in-the-loop required:** A human contributor must review, understand, test, and take full responsibility for every line submitted.
+- **No autonomous submissions:** Pull requests or issues opened automatically by an unreviewed agent will be closed without review.
+- **Explainability:** If you cannot explain what your code does and how it interacts with the rest of the codebase without consulting an AI session, do not submit it.
+
+### 2. Licensing & Provenance
+- **License compatibility:** You are responsible for ensuring that any AI-assisted code you submit can be legally contributed under this project's license (and Developer Certificate of Origin / CLA, if applicable).
+- **No restricted outputs:** Do not use AI tools whose terms of service conflict with open-source licensing or restrict redistribution.
+
+### 3. Disclosure Requirements
+You must disclose AI usage whenever an AI tool **materially contributes** to your submission (e.g., generating functions, test suites, refactoring logic, or drafting architecture). Routine IDE autocomplete, spell-checking, or using AI strictly to read/explain existing code does not require disclosure.
+
+- **In your Pull Request description:** Include a brief **AI Disclosure** note stating:
+  - Which tool(s) and model(s) were used.
+  - Which parts of the PR were AI-assisted vs. written manually.
+  - How you verified and tested the output.
+- **Commit trailers:** 
+  - *Disallow co-author tags:* Do **not** list AI tools in `Co-authored-by:` commit trailers, as AI tools cannot hold copyright or sign off on contributions.
+
+### 4. Prohibited Uses
+- **Low-effort "slop" PRs:** Submitting unverified, bloated, or hallucinated code/bug reports will result in immediate closure and potential repository bans.
+- **AI-generated issue/PR replies:** Do not paste unedited LLM walls of text into review threads.
